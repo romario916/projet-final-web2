@@ -1,0 +1,17 @@
+{
+  // Active le formatage auto à l'enregistrement
+  "editor.formatOnSave": true,
+
+  // Définit Prettier comme formateur par défaut
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Sauvegarde automatique quand tu changes de fenêtre
+  "files.autoSave": "onFocusChange",
+
+  // (Optionnel) Utilise des tabulations de 2 espaces
+  "editor.tabSize": 2,
+
+  // (Optionnel) Active les suggestions intelligentes pour JS/React
+  "javascript.suggest.autoImports": true,
+  "typescript.suggest.autoImports": true
+}

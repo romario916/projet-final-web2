@@ -1,0 +1,31 @@
+.form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.dark-mode .form {
+  background: #2c3e50;
+  color: var(--text-dark);
+}
+
+.input {
+  margin-bottom: 15px !important;
+}
+
+.button {
+  margin-top: 20px !important;
+  background-color: var(--primary-color) !important;
+}
+
+.dark-mode .button {
+  background-color: var(--secondary-color) !important;
+}
+
+.error {
+  margin: 10px 0;
+  text-align: center;
+}

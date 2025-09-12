@@ -1,0 +1,9 @@
+.container {
+  padding: 20px;
+  background: var(--background-light);
+  min-height: 100vh;
+}
+
+.dark-mode .container {
+  background: var(--background-dark);
+}
