@@ -56,15 +56,15 @@ function Dashboard() {
       {summary ? (
         <>
           <div className="grid">
-            <div className="card stat">
+            <div className="card stat1">
               <h3>Total revenus</h3>
               <p className="big">{summary.totalIncomes?.toFixed(2) ?? "0.00"} €</p>
             </div>
-            <div className="card stat">
+            <div className="card stat2">
               <h3>Total dépenses</h3>
               <p className="big">{summary.totalExpenses?.toFixed(2) ?? "0.00"} €</p>
             </div>
-            <div className="card stat">
+            <div className="card stat3">
               <h3>Solde</h3>
               <p className="big">{(summary.balance ?? 0).toFixed(2)} €</p>
               {summary.balance < 0 && <p className="alert">Vous avez dépassé votre budget ce mois-ci de {Math.abs(summary.balance).toFixed(2)} €</p>}

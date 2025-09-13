@@ -24,11 +24,17 @@ function Profile() {
       <div className="card">
         {user ? (
           <>
-            <p><strong>Email :</strong> {user.email}</p>
-            <p><strong>Date de création :</strong> {new Date(user.createdAt).toLocaleString()}</p>
-            <p>Changer le mot de passe n'est pas implémenté côté front — tu peux ajouter un endpoint si tu veux.</p>
+            <p>
+              <strong>Email :</strong> {user.email}
+            </p>
+            <p>
+              <strong>Date de création :</strong>{" "}
+              {new Date(user.createdAt).toLocaleString()}
+            </p>
           </>
-        ) : <p>Chargement...</p>}
+        ) : (
+          <p>Chargement...</p>
+        )}
       </div>
     </div>
   );

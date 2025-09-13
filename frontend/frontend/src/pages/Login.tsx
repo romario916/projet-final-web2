@@ -21,9 +21,20 @@ function Login() {
   return (
     <form onSubmit={handleSubmit} className="form">
       <h2>Connexion</h2>
-      <input placeholder="Email" value={email} onChange={(e) => setEmail(e.target.value)} />
-      <input type="password" placeholder="Mot de passe" value={password} onChange={(e) => setPassword(e.target.value)} />
-      <button type="submit">Se connecter</button>
+      <input
+        placeholder="Email"
+        value={email}
+        onChange={(e) => setEmail(e.target.value)}
+      />
+      <input
+        type="password"
+        placeholder="Mot de passe"
+        value={password}
+        onChange={(e) => setPassword(e.target.value)}
+      />
+      <button className="connecter" type="submit">
+        Se connecter
+      </button>
     </form>
   );
 }
